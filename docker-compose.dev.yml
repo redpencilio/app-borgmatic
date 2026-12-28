@@ -6,7 +6,7 @@ services:
     entrypoint: ["echo", "Service disabled"]
     restart: "no"
   borgmatic-restore:
-    image: ghcr.io/borgmatic-collective/borgmatic:1.8.13
+    image: ghcr.io/borgmatic-collective/borgmatic:2.2.3
     restart: "no"
     volumes:
       - ./config/borgmatic.d:/etc/borgmatic.d:ro

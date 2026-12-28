@@ -1,6 +1,6 @@
 services:
   borgmatic:
-    image: ghcr.io/borgmatic-collective/borgmatic:1.8.13
+    image: ghcr.io/borgmatic-collective/borgmatic:2.2.3
     restart: always
     volumes:
       - ./config/useful-scripts:/useful-scripts
