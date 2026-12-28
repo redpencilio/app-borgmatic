@@ -1,6 +1,6 @@
 services:
   borgmatic:
-    image: ghcr.io/borgmatic-collective/borgmatic:1.8.13
+    image: ghcr.io/borgmatic-collective/borgmatic:2.2.3
     restart: always
     volumes:
       - ./config/useful-scripts:/useful-scripts
@@ -17,7 +17,7 @@ services:
       BACKUP_CRON: 45 2 * * *
       CRON_COMMAND: /usr/local/bin/borgmatic --stats -v 0 2>&1
   borgmatic-exporter:
-    image: ghcr.io/maxim-mityutko/borgmatic-exporter:v0.2.5
+    image: ghcr.io/maxim-mityutko/borgmatic-exporter:v0.6.4
     restart: always
     volumes:
       - ./config/borgmatic.d:/etc/borgmatic.d:ro
